@@ -6,3 +6,4 @@ Line from main
 
 First line of conflict
 
+This edit is on git alone
